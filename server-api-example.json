@@ -1,0 +1,9 @@
+[
+  {
+    "name": "Example server (replace me)",
+    "country": "Sweden",
+    "protocol": "WireGuard",
+    "address": "vpn.example.net:51820",
+    "ping": "—"
+  }
+]
